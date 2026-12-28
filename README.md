@@ -839,6 +839,8 @@ Where to look for a job in Web3
 - https://app.jobstash.xyz/jobs
 
 - https://interested.fyi/
+
+- https://www.trueup.io/jobs not only web3
   
   VCs / ecosystems have their lists of open roles for their portfolio companies: 
 
